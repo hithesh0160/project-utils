@@ -2,7 +2,7 @@
   "repository": "project-utils",
   "description": "Curated collection of tool notes, prompts, and templates for software projects",
   "version": "1.0.0",
-  "last_updated": "2026-08-21",
+  "last_updated": "2026-12-06",
   "for_ai_agents": true,
   "entry_points": {
     "primary": "AGENTS.md",
@@ -54,6 +54,12 @@
             "file": "docs/agents/memory/llm-wiki.md",
             "tags": ["wiki", "knowledge-base", "research", "autonomous"],
             "use_cases": ["knowledge_management", "research_on_miss", "documentation"]
+          },
+          {
+            "name": "Memorix",
+            "file": "docs/agents/memory/memorix.md",
+            "tags": ["memory", "cross-agent", "mcp", "hooks", "codex", "kiro"],
+            "use_cases": ["cross_agent_memory", "session_context", "lifecycle_capture", "codex_integration"]
           },
           {
             "name": "UltraContext",

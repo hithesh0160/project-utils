@@ -26,6 +26,7 @@ Memory engines, knowledge graphs, and context management.
 - `docs/agents/memory/garrytan-gbrain.md` - GBrain (`garrytan/gbrain`) AI agent memory engine with self-wiring typed knowledge graphs by Garry Tan.
 - `docs/agents/memory/topoteretes-cognee.md` - Cognee (`topoteretes/cognee`) AI memory engine with hybrid vector search and semantic knowledge graphs.
 - `docs/agents/memory/llm-wiki.md` - LLM Wiki (`Oshayr/LLM-Wiki`) plugin for autonomous knowledge management, research-on-miss, and local web UI.
+- `docs/agents/memory/memorix.md` - Memorix cross-agent project memory through MCP and Codex lifecycle hooks.
 - `docs/agents/memory/ultracontext.md` - Shared context infrastructure for AI agents and coding sessions.
 
 #### Agent Skills (`docs/agents/skills/`)
