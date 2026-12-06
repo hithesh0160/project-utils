@@ -1,3 +1,6 @@
 [submodule "ai-job-search"]
 	path = ai-job-search
 	url = https://github.com/ai-job-search-dev/ai-job-search.git
+[submodule "gods-eye-view"]
+	path = gods-eye-view
+	url = https://github.com/bilawalsidhu/gods-eye-view.git

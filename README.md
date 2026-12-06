@@ -36,6 +36,7 @@ Skill systems, registries, and procedural knowledge.
 - `docs/agents/skills/voltagent-awesome-openclaw-skills.md` - Awesome OpenClaw Skills (`VoltAgent/awesome-openclaw-skills`) curated index of 5,000+ agent skills.
 - `docs/agents/skills/huggingface-upskill.md` - Hugging Face Upskill (`huggingface/upskill`) skill generation, distillation, and evaluation tool.
 - `docs/agents/skills/dietrichgebert-ponytail.md` - Ponytail (`DietrichGebert/ponytail`) anti-over-engineering decision ladder skill for AI agents.
+- `docs/agents/skills/jakeschincariol-youtube-agent-skill.md` - YouTube Agent Skill (`Jakeschincariol/youtube-agent-skill`) eleven Claude skills that run a YouTube channel: scripts off hook formulas, title/thumbnail linting, retention, edits, Shorts, and virality.
 
 #### Agent Capabilities (`docs/agents/capabilities/`)
 Agent tools, capabilities, and specialized functions.
@@ -298,6 +299,18 @@ upskill/.gitkeep
 ```
 
 </details>
+
+### God's Eye View (`gods-eye-view/`)
+
+A real-time browser-based 3D geospatial and OSINT visualization console powered by CesiumJS, Vue 3, Pinia, local Node provider proxies, WebUSB SDR decoding, voice/chat control, and an MCP server.
+
+- [Project README and quick start](gods-eye-view/README.md)
+- [Application architecture](gods-eye-view/docs/APPLICATION.md)
+- [Renderer contract](gods-eye-view/docs/RENDERER-CONTRACT.md)
+- [Code boundaries](gods-eye-view/docs/CODE-BOUNDARIES.md)
+- [Tools and MCP server](gods-eye-view/docs/TOOLS.md) · [MCP setup](gods-eye-view/docs/MCP_SETUP.md)
+- [Data sources](gods-eye-view/DATA_SOURCES.md)
+- [Upstream repository](https://github.com/bilawalsidhu/gods-eye-view)
 
 ## What Belongs Here
 

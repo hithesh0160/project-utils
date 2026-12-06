@@ -12,3 +12,7 @@ scratch/
 # Generated exports
 exports/
 *.zip
+
+# Python bytecode
+__pycache__/
+*.pyc

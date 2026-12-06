@@ -95,6 +95,12 @@
             "file": "docs/agents/skills/dietrichgebert-ponytail.md",
             "tags": ["skills", "anti-pattern", "decision-ladder", "simplicity"],
             "use_cases": ["prevent_over_engineering", "decision_making"]
+          },
+          {
+            "name": "YouTube Agent Skill",
+            "file": "docs/agents/skills/jakeschincariol-youtube-agent-skill.md",
+            "tags": ["skills", "youtube", "content-creation", "claude", "video"],
+            "use_cases": ["content_creation", "script_writing", "video_seo", "retention_analysis", "shorts", "channel_audit"]
           }
         ]
       },

@@ -56,7 +56,7 @@ Read `README.md` for:
 
 - **agents/frameworks/** - Orchestration, execution (CrewAI, GSD, OpenWork)
 - **agents/memory/** - Memory engines (GBrain, Cognee, LLM Wiki)
-- **agents/skills/** - Skill systems (Skills.sh, Upskill, Ponytail)
+- **agents/skills/** - Skill systems (Skills.sh, Upskill, Ponytail, YouTube Agent Skill)
 - **agents/capabilities/** - Agent tools (Agent Reach, Autoresearch)
 - **llm-inference/** - LLM optimization (KV Caching, PagedAttention, Omniroute)
 - **testing/** - Test frameworks (Playwright, Appium, Selenium, Pytest)
