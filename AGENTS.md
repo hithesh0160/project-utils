@@ -18,6 +18,8 @@ This repo is a curated collection of notes, prompts, templates, and workflow doc
   - `devops-infra/` — CI/CD, notifications, infrastructure
   - `dev-stacks/` — Complete development stacks
   - `analysis-docs/` — Tools for understanding/documenting codebases
+  - `media/` — Video editing, lossless cutting, and local voice/TTS tools
+  - `mobile/` — Android utilities, web-app wrappers, and on-device mobile tools
   - `resources/` — Meta-resources, catalogs, evaluation checklists
 - `prompts/` — reusable LLM prompts for codebase analysis, planning, and execution.
 - `templates/` — repeatable document formats for tool notes, plans, and project maps.
@@ -60,6 +62,8 @@ This repo is a curated collection of notes, prompts, templates, and workflow doc
   - `devops-infra/` for CI/CD and infrastructure
   - `dev-stacks/` for full-stack setups
   - `analysis-docs/` for codebase analysis tools
+  - `media/` for video editing, voice cloning, and TTS tools
+  - `mobile/` for Android utilities, web-app wrappers, and on-device mobile tools
   - `resources/` for catalogs and meta-tools
 
 ## What This Repo Is Not

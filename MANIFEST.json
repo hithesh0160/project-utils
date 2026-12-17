@@ -2,7 +2,7 @@
   "repository": "project-utils",
   "description": "Curated collection of tool notes, prompts, and templates for software projects",
   "version": "1.0.0",
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-17",
   "for_ai_agents": true,
   "entry_points": {
     "primary": "AGENTS.md",
@@ -31,6 +31,12 @@
             "file": "docs/agents/frameworks/different-ai-openwork.md",
             "tags": ["desktop", "workspace", "local-first"],
             "use_cases": ["agent_workspace", "local_development"]
+          },
+          {
+            "name": "Paperclip",
+            "file": "docs/agents/frameworks/paperclip.md",
+            "tags": ["agent-orchestration", "multi-agent", "governance", "budgets", "mcp", "claude-code", "codex"],
+            "use_cases": ["multi_agent_orchestration", "agent_governance", "cost_control", "scheduled_routines"]
           }
         ]
       },
@@ -107,6 +113,30 @@
             "file": "docs/agents/skills/jakeschincariol-youtube-agent-skill.md",
             "tags": ["skills", "youtube", "content-creation", "claude", "video"],
             "use_cases": ["content_creation", "script_writing", "video_seo", "retention_analysis", "shorts", "channel_audit"]
+          },
+          {
+            "name": "rea-video",
+            "file": "docs/agents/skills/juneyaooo-rea-video.md",
+            "tags": ["skills", "video", "reverse-engineering", "forensics", "videomd", "ffmpeg", "vlm", "aigc-detection", "claude-code", "codex"],
+            "use_cases": ["video_analysis", "video_reverse_engineering", "shot_breakdown", "aigc_detection", "remake_planning"]
+          },
+          {
+            "name": "ffmpeg-skill",
+            "file": "docs/agents/skills/kajisho5-ffmpeg-skill.md",
+            "tags": ["skills", "ffmpeg", "video", "audio", "mcp", "captions", "loudness", "claude-code", "codex", "cursor"],
+            "use_cases": ["video_editing", "audio_processing", "caption_burning", "platform_export", "loudness_normalization"]
+          },
+          {
+            "name": "editonny",
+            "file": "docs/agents/skills/soumatheusgomes-editonny.md",
+            "tags": ["skills", "video", "video-editing", "captions", "motion-scenes", "claude-code", "codex"],
+            "use_cases": ["conversational_video_editing", "pause_removal", "caption_burning", "reframe"]
+          },
+          {
+            "name": "rea-games",
+            "file": "docs/agents/skills/erkamyaman-rea-games.md",
+            "tags": ["skills", "gamedev", "reverse-engineering", "verification", "deterministic", "godot", "bevy", "unity"],
+            "use_cases": ["game_reverse_engineering", "clean_room_porting", "deterministic_verification"]
           }
         ]
       },
@@ -142,6 +172,12 @@
             "file": "docs/agents/capabilities/firecrawl.md",
             "tags": ["scraping", "crawling", "llm-ready", "markdown", "ai-agents", "api-first", "rag", "mcp"],
             "use_cases": ["web_scraping", "ai_data_ingestion", "rag_pipelines", "autonomous_research", "documentation_crawling", "llm_training_data"]
+          },
+          {
+            "name": "Maxun",
+            "file": "docs/agents/capabilities/maxun.md",
+            "tags": ["scraping", "crawling", "playwright", "no-code", "automation", "monitoring", "mcp", "self-hosted"],
+            "use_cases": ["web_scraping", "structured_extraction", "site_monitoring", "browser_automation"]
           },
           {
             "name": "Agent Lightning",
@@ -259,6 +295,12 @@
           "file": "docs/devops-infra/digitalplatdev-freedomain.md",
           "tags": ["domain", "dns", "free", "registration"],
           "use_cases": ["free_domains", "dns_management", "domain_registration"]
+        },
+        {
+          "name": "Coolify",
+          "file": "docs/devops-infra/coolify.md",
+          "tags": ["paas", "self-hosted", "docker", "deployment", "reverse-proxy", "mcp", "cli"],
+          "use_cases": ["self_hosted_paas", "app_deployment", "database_hosting", "preview_deployments"]
         }
       ]
     },
@@ -293,6 +335,58 @@
           "file": "docs/analysis-docs/neilsonnn-image-blaster.md",
           "tags": ["3d", "generative", "image-to-world", "claude"],
           "use_cases": ["3d_generation", "image_to_3d", "world_generation"]
+        }
+      ]
+    },
+    "media": {
+      "description": "Video editing, lossless cutting, and local voice/TTS tools",
+      "tools": [
+        {
+          "name": "LosslessCut",
+          "file": "docs/media/lossless-cut.md",
+          "tags": ["video", "audio", "ffmpeg", "lossless", "gui", "cli"],
+          "use_cases": ["lossless_cutting", "container_remuxing", "track_extraction"]
+        },
+        {
+          "name": "OpenCut",
+          "file": "docs/media/opencut.md",
+          "tags": ["video", "video-editor", "rust", "cross-platform"],
+          "use_cases": ["video_editing", "browser_video_editor"]
+        },
+        {
+          "name": "BananaV",
+          "file": "docs/media/bananav.md",
+          "tags": ["video", "nle", "rust", "wgpu", "openfx", "vst3", "mcp", "cli"],
+          "use_cases": ["video_editing", "nle_compositing", "agent_video_editing"]
+        },
+        {
+          "name": "VoiceStudio",
+          "file": "docs/media/voicestudio.md",
+          "tags": ["voice", "tts", "voice-cloning", "dubbing", "transcription", "mcp", "skills", "local-first"],
+          "use_cases": ["voice_cloning", "text_to_speech", "video_dubbing", "audio_transcription"]
+        },
+        {
+          "name": "Audio8 TTS",
+          "file": "docs/media/audio8-tts.md",
+          "tags": ["tts", "voice-cloning", "gguf", "llama-cpp", "onnx", "sglang"],
+          "use_cases": ["text_to_speech", "zero_shot_voice_cloning", "local_tts_inference"]
+        }
+      ]
+    },
+    "mobile": {
+      "description": "Android utilities, web-app wrappers, and on-device mobile tools",
+      "tools": [
+        {
+          "name": "Wrappli",
+          "file": "docs/mobile/wrappli.md",
+          "tags": ["mobile", "android", "webview", "apk", "privacy", "pwa", "self-hosted"],
+          "use_cases": ["web_to_android_apk", "app_isolation", "multi_account_web_apps", "per_app_vpn_routing"]
+        },
+        {
+          "name": "ApkStart",
+          "file": "docs/mobile/apkstart.md",
+          "tags": ["mobile", "android", "apk", "windows", "emulator", "qemu", "electron"],
+          "use_cases": ["run_android_apps_on_windows", "apk_desktop_integration", "local_apk_testing"]
         }
       ]
     },
@@ -357,31 +451,62 @@
       "ci_cd": ["docs/devops-infra/github-actions.md"],
       "mobile_testing": ["docs/testing/appium-android.md"],
       "codebase_analysis": ["docs/analysis-docs/graphify.md"],
-      "web_scraping": ["docs/agents/capabilities/firecrawl.md", "docs/agents/capabilities/apify.md", "docs/agents/capabilities/agent-browser.md"],
+      "web_scraping": ["docs/agents/capabilities/firecrawl.md", "docs/agents/capabilities/apify.md", "docs/agents/capabilities/maxun.md", "docs/agents/capabilities/agent-browser.md"],
       "platform_scraping": ["docs/agents/capabilities/apify.md"],
       "ai_data_ingestion": ["docs/agents/capabilities/firecrawl.md"],
-      "rag_pipelines": ["docs/agents/capabilities/firecrawl.md"]
+      "rag_pipelines": ["docs/agents/capabilities/firecrawl.md"],
+      "video_reverse_engineering": ["docs/agents/skills/juneyaooo-rea-video.md"],
+      "remake_planning": ["docs/agents/skills/juneyaooo-rea-video.md"],
+      "video_editing": ["docs/agents/skills/kajisho5-ffmpeg-skill.md", "docs/agents/skills/soumatheusgomes-editonny.md", "docs/media/bananav.md", "docs/media/opencut.md"],
+      "lossless_cutting": ["docs/media/lossless-cut.md", "docs/agents/skills/kajisho5-ffmpeg-skill.md"],
+      "multi_agent_orchestration": ["docs/agents/frameworks/paperclip.md"],
+      "game_reverse_engineering": ["docs/agents/skills/erkamyaman-rea-games.md"],
+      "voice_cloning": ["docs/media/voicestudio.md", "docs/media/audio8-tts.md"],
+      "text_to_speech": ["docs/media/voicestudio.md", "docs/media/audio8-tts.md"],
+      "web_to_android_apk": ["docs/mobile/wrappli.md", "docs/dev-stacks/react-vite-capacitor.md"],
+      "app_isolation": ["docs/mobile/wrappli.md"],
+      "run_android_apps_on_windows": ["docs/mobile/apkstart.md"],
+      "local_apk_testing": ["docs/mobile/apkstart.md", "docs/testing/appium-android.md"],
+      "self_hosted_paas": ["docs/devops-infra/coolify.md"],
+      "app_deployment": ["docs/devops-infra/coolify.md", "docs/devops-infra/github-actions.md"]
     },
     "by_tag": {
-      "mcp": ["docs/agents/frameworks/crewai-llm-hooks.md", "docs/agents/memory/garrytan-gbrain.md", "docs/agents/capabilities/agent-reach.md", "docs/agents/capabilities/agent-browser.md", "docs/agents/capabilities/apify.md", "docs/agents/capabilities/firecrawl.md", "docs/llm-inference/omniroute.md", "docs/testing/playwright.md"],
+      "mcp": ["docs/agents/frameworks/crewai-llm-hooks.md", "docs/agents/frameworks/paperclip.md", "docs/agents/memory/garrytan-gbrain.md", "docs/agents/capabilities/agent-reach.md", "docs/agents/capabilities/agent-browser.md", "docs/agents/capabilities/apify.md", "docs/agents/capabilities/firecrawl.md", "docs/agents/capabilities/maxun.md", "docs/agents/skills/kajisho5-ffmpeg-skill.md", "docs/media/bananav.md", "docs/media/voicestudio.md", "docs/llm-inference/omniroute.md", "docs/testing/playwright.md", "docs/devops-infra/coolify.md"],
       "memory": ["docs/agents/memory/garrytan-gbrain.md", "docs/agents/memory/topoteretes-cognee.md", "docs/llm-inference/paged-attention.md"],
       "optimization": ["docs/llm-inference/kv-caching.md", "docs/llm-inference/paged-attention.md"],
-      "rust": ["docs/agents/capabilities/agent-browser.md"],
+      "rust": ["docs/agents/capabilities/agent-browser.md", "docs/media/bananav.md", "docs/media/opencut.md"],
       "browser": ["docs/agents/capabilities/agent-browser.md", "docs/testing/playwright.md"],
-      "verification": ["docs/agents/skills/unlazy.md"],
+      "verification": ["docs/agents/skills/unlazy.md", "docs/agents/skills/erkamyaman-rea-games.md"],
       "anti-laziness": ["docs/agents/skills/unlazy.md", "docs/agents/skills/dietrichgebert-ponytail.md"],
-      "scraping": ["docs/agents/capabilities/firecrawl.md", "docs/agents/capabilities/apify.md"],
-      "crawling": ["docs/agents/capabilities/firecrawl.md", "docs/agents/capabilities/apify.md"],
+      "scraping": ["docs/agents/capabilities/firecrawl.md", "docs/agents/capabilities/apify.md", "docs/agents/capabilities/maxun.md"],
+      "crawling": ["docs/agents/capabilities/firecrawl.md", "docs/agents/capabilities/apify.md", "docs/agents/capabilities/maxun.md"],
       "llm-ready": ["docs/agents/capabilities/firecrawl.md"],
       "api-first": ["docs/agents/capabilities/firecrawl.md"],
       "serverless": ["docs/agents/capabilities/apify.md"],
-      "marketplace": ["docs/agents/capabilities/apify.md"]
+      "marketplace": ["docs/agents/capabilities/apify.md"],
+      "video": ["docs/agents/skills/juneyaooo-rea-video.md", "docs/agents/skills/jakeschincariol-youtube-agent-skill.md", "docs/agents/skills/kajisho5-ffmpeg-skill.md", "docs/agents/skills/soumatheusgomes-editonny.md", "docs/media/lossless-cut.md", "docs/media/opencut.md", "docs/media/bananav.md"],
+      "videomd": ["docs/agents/skills/juneyaooo-rea-video.md"],
+      "tts": ["docs/media/voicestudio.md", "docs/media/audio8-tts.md"],
+      "voice-cloning": ["docs/media/voicestudio.md", "docs/media/audio8-tts.md"],
+      "agent-orchestration": ["docs/agents/frameworks/paperclip.md"],
+      "mobile": ["docs/mobile/wrappli.md", "docs/mobile/apkstart.md", "docs/dev-stacks/react-vite-capacitor.md", "docs/testing/appium-android.md"],
+      "android": ["docs/mobile/wrappli.md", "docs/mobile/apkstart.md", "docs/dev-stacks/react-vite-capacitor.md", "docs/testing/appium-android.md"],
+      "webview": ["docs/mobile/wrappli.md"],
+      "apk": ["docs/mobile/wrappli.md", "docs/mobile/apkstart.md"],
+      "self-hosted": ["docs/devops-infra/coolify.md", "docs/agents/capabilities/maxun.md", "docs/mobile/wrappli.md"],
+      "docker": ["docs/devops-infra/coolify.md", "docs/testing/docker-test-runners.md"]
     }
   },
   "related_tools": {
     "kv-caching_with": ["paged-attention"],
     "crewai-llm-hooks_with": ["agent-reach", "gbrain"],
     "playwright_with": ["allure-reports", "docker-test-runners"],
-    "graphify_with": ["ultracontext"]
+    "graphify_with": ["ultracontext"],
+    "rea-video_with": ["youtube-agent-skill", "ffmpeg-skill", "rea-games"],
+    "ffmpeg-skill_with": ["lossless-cut", "rea-video", "editonny"],
+    "voicestudio_with": ["audio8-tts", "ffmpeg-skill"],
+    "wrappli_with": ["react-vite-capacitor", "appium-android", "apkstart"],
+    "apkstart_with": ["wrappli", "react-vite-capacitor", "appium-android"],
+    "coolify_with": ["github-actions", "digitalplatdev-freedomain", "telegram-automation"]
   }
 }

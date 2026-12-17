@@ -19,6 +19,7 @@ Agent orchestration, execution control, and workspaces.
 - `docs/agents/frameworks/crewai-llm-hooks.md` - CrewAI LLM Hooks for intercepting and controlling language model interactions.
 - `docs/agents/frameworks/get-shit-done.md` - Get Shit Done (`gsd-build/get-shit-done` / `open-gsd/gsd-core`) spec-driven framework to eliminate context rot.
 - `docs/agents/frameworks/different-ai-openwork.md` - OpenWork (`different-ai/openwork`) local-first desktop application and agent workspace.
+- `docs/agents/frameworks/paperclip.md` - Paperclip (`paperclipai/paperclip`) open-source orchestration control plane for teams of AI agents with org charts, budgets, heartbeats, and governance.
 
 #### Agent Memory (`docs/agents/memory/`)
 Memory engines, knowledge graphs, and context management.
@@ -38,6 +39,10 @@ Skill systems, registries, and procedural knowledge.
 - `docs/agents/skills/huggingface-upskill.md` - Hugging Face Upskill (`huggingface/upskill`) skill generation, distillation, and evaluation tool.
 - `docs/agents/skills/dietrichgebert-ponytail.md` - Ponytail (`DietrichGebert/ponytail`) anti-over-engineering decision ladder skill for AI agents.
 - `docs/agents/skills/jakeschincariol-youtube-agent-skill.md` - YouTube Agent Skill (`Jakeschincariol/youtube-agent-skill`) eleven Claude skills that run a YouTube channel: scripts off hook formulas, title/thumbnail linting, retention, edits, Shorts, and virality.
+- `docs/agents/skills/juneyaooo-rea-video.md` - rea-video (`JuneYaooo/rea-video`) shot-by-shot video reverse-engineering CLI and agent skill outputting layered `VIDEO.md` breakdowns, forensics, and remake plans.
+- `docs/agents/skills/kajisho5-ffmpeg-skill.md` - ffmpeg-skill (`kajisho5/ffmpeg-skill`) 41 Python stdlib FFmpeg tools with a parser-derived SPEC contract and MCP server for coding agents.
+- `docs/agents/skills/soumatheusgomes-editonny.md` - editonny (`soumatheusgomes/editonny`) conversational local video editing skill for Claude Code and Codex with pause cutting, captions, reframing, and motion scenes.
+- `docs/agents/skills/erkamyaman-rea-games.md` - rea-games (`erkamyaman/rea-games`) deterministic game reverse-engineering skill (`GAME.md`) and multi-engine clean-room verification harness.
 
 #### Agent Capabilities (`docs/agents/capabilities/`)
 Agent tools, capabilities, and specialized functions.
@@ -47,6 +52,7 @@ Agent tools, capabilities, and specialized functions.
 - `docs/agents/capabilities/apify.md` - Apify full-stack web scraping platform with 53,000+ Actors for platform-specific scraping and serverless automation.
 - `docs/agents/capabilities/autoresearch.md` - Autoresearch (`karpathy/autoresearch`) autonomous ML research loop and experiment framework by Andrej Karpathy.
 - `docs/agents/capabilities/firecrawl.md` - Firecrawl API-first web context platform for AI agents converting web pages to LLM-ready markdown.
+- `docs/agents/capabilities/maxun.md` - Maxun (`getmaxun/maxun`) open-source web data platform for Playwright-based extraction, crawling, search, monitoring, and MCP access.
 - `docs/agents/capabilities/microsoft-agent-lightning.md` - Agent Lightning (`microsoft/agent-lightning`) RL & prompt optimization framework for AI agents.
 
 ### LLM Inference (`docs/llm-inference/`)
@@ -79,6 +85,7 @@ CI/CD, notifications, and infrastructure.
 - `docs/devops-infra/github-actions.md` - CI, scheduled jobs, artifacts, and repo automation patterns.
 - `docs/devops-infra/telegram-automation.md` - Telegram bot notifications from scripts and CI.
 - `docs/devops-infra/digitalplatdev-freedomain.md` - FreeDomain (`DigitalPlatDev/FreeDomain`) open-source free domain registration and DNS service.
+- `docs/devops-infra/coolify.md` - Coolify (`coollabsio/coolify`) self-hostable Apache-2.0 PaaS for deploying apps, databases, and 360+ services over SSH with automatic HTTPS, CLI, and `/mcp`.
 
 ### Development Stacks (`docs/dev-stacks/`)
 Complete development stacks.
@@ -91,6 +98,21 @@ Tools for understanding and documenting codebases.
 
 - `docs/analysis-docs/graphify.md` - Graphify setup, commands, and project workflow notes.
 - `docs/analysis-docs/neilsonnn-image-blaster.md` - Image Blaster (`neilsonnn/image-blaster`) image-to-3D-world generative pipeline for Claude Code.
+
+### Media & Voice (`docs/media/`)
+Video editing, lossless cutting, and local voice/TTS tools.
+
+- `docs/media/lossless-cut.md` - LosslessCut (`mifi/lossless-cut`) cross-platform FFmpeg GUI, CLI, and HTTP API for lossless video and audio cutting and remuxing.
+- `docs/media/opencut.md` - OpenCut (`opencut-app/opencut`) open-source CapCut alternative rewriting onto a shared Rust core with planned plugins and MCP.
+- `docs/media/bananav.md` - BananaV (`acasoq-web/BananaV`) Rust non-linear video editor with GPU effects, OpenFX 1.5 and VST 3 hosts, `bananav-cli`, and MCP server.
+- `docs/media/voicestudio.md` - VoiceStudio (`debpalash/voicestudio`) local-first ElevenLabs alternative for voice cloning, voice design, dubbing, transcription, REST API, and MCP.
+- `docs/media/audio8-tts.md` - Audio8 TTS (`Edge0-AI/Audio8_TTS`) compact 0.6B and 0.1B zero-shot voice cloning TTS models with PyTorch, ONNX, `llama.cpp`/GGUF, and SGLang Omni runtimes.
+
+### Mobile & Android (`docs/mobile/`)
+Android utilities, web-app wrappers, and on-device mobile tools.
+
+- `docs/mobile/wrappli.md` - Wrappli (`arikw/wrappli`) open-source Android app that compiles and signs standalone isolated WebView APKs from any website directly on Android 10+.
+- `docs/mobile/apkstart.md` - ApkStart (`RoutineMiku/apkstart`) Windows 10/11 x64 Android APK runner wrapping an isolated Android 14 QEMU runtime into native desktop windows and shortcuts.
 
 ### Resources (`docs/resources/`)
 Meta-resources, catalogs, and evaluation checklists.
@@ -341,6 +363,8 @@ A real-time browser-based 3D geospatial and OSINT visualization console powered 
    - `devops-infra/` for CI/CD and infrastructure
    - `dev-stacks/` for full-stack setups
    - `analysis-docs/` for codebase analysis tools
+   - `media/` for video editing, voice cloning, and TTS tools
+   - `mobile/` for Android utilities, web-app wrappers, and on-device mobile tools
    - `resources/` for catalogs and meta-tools
 
 ## Naming Convention

@@ -54,16 +54,18 @@ Read `README.md` for:
 
 ## Tool Categories
 
-- **agents/frameworks/** - Orchestration, execution (CrewAI, GSD, OpenWork)
+- **agents/frameworks/** - Orchestration, execution (CrewAI, GSD, OpenWork, Paperclip)
 - **agents/memory/** - Memory engines (GBrain, Cognee, LLM Wiki)
-- **agents/skills/** - Skill systems (Skills.sh, Upskill, Ponytail, YouTube Agent Skill)
-- **agents/capabilities/** - Agent tools (Agent Reach, Autoresearch)
+- **agents/skills/** - Skill systems (Skills.sh, Upskill, Ponytail, YouTube Agent Skill, rea-video, ffmpeg-skill, editonny, rea-games)
+- **agents/capabilities/** - Agent tools (Agent Reach, Autoresearch, Firecrawl, Apify, Maxun)
 - **llm-inference/** - LLM optimization (KV Caching, PagedAttention, Omniroute)
 - **testing/** - Test frameworks (Playwright, Appium, Selenium, Pytest)
 - **ui-components/** - Frontend libs (Animate UI, Inspira UI, Lenis)
-- **devops-infra/** - CI/CD (GitHub Actions, Telegram, FreeDomain)
+- **devops-infra/** - CI/CD (GitHub Actions, Telegram, FreeDomain, Coolify)
 - **dev-stacks/** - Full stacks (React+Vite+Capacitor, nanochat)
 - **analysis-docs/** - Codebase analysis (Graphify, Image Blaster)
+- **media/** - Video editing, lossless cutting, and local voice/TTS (LosslessCut, OpenCut, BananaV, VoiceStudio, Audio8 TTS)
+- **mobile/** - Android utilities, web-app wrappers, and on-device mobile tools (Wrappli, ApkStart)
 - **resources/** - Catalogs (Free for Dev, Tool Evaluation)
 
 ## Example Workflows
