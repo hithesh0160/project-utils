@@ -360,6 +360,12 @@
           "use_cases": ["video_editing", "nle_compositing", "agent_video_editing"]
         },
         {
+          "name": "FilmCraft",
+          "file": "docs/media/filmcraft.md",
+          "tags": ["video", "nle", "rust", "wgpu", "wasm", "mcp", "cli", "otio"],
+          "use_cases": ["video_editing", "nle_compositing", "agent_video_editing", "timeline_interchange"]
+        },
+        {
           "name": "VoiceStudio",
           "file": "docs/media/voicestudio.md",
           "tags": ["voice", "tts", "voice-cloning", "dubbing", "transcription", "mcp", "skills", "local-first"],
@@ -457,7 +463,7 @@
       "rag_pipelines": ["docs/agents/capabilities/firecrawl.md"],
       "video_reverse_engineering": ["docs/agents/skills/juneyaooo-rea-video.md"],
       "remake_planning": ["docs/agents/skills/juneyaooo-rea-video.md"],
-      "video_editing": ["docs/agents/skills/kajisho5-ffmpeg-skill.md", "docs/agents/skills/soumatheusgomes-editonny.md", "docs/media/bananav.md", "docs/media/opencut.md"],
+      "video_editing": ["docs/agents/skills/kajisho5-ffmpeg-skill.md", "docs/agents/skills/soumatheusgomes-editonny.md", "docs/media/bananav.md", "docs/media/filmcraft.md", "docs/media/opencut.md"],
       "lossless_cutting": ["docs/media/lossless-cut.md", "docs/agents/skills/kajisho5-ffmpeg-skill.md"],
       "multi_agent_orchestration": ["docs/agents/frameworks/paperclip.md"],
       "game_reverse_engineering": ["docs/agents/skills/erkamyaman-rea-games.md"],
@@ -471,10 +477,10 @@
       "app_deployment": ["docs/devops-infra/coolify.md", "docs/devops-infra/github-actions.md"]
     },
     "by_tag": {
-      "mcp": ["docs/agents/frameworks/crewai-llm-hooks.md", "docs/agents/frameworks/paperclip.md", "docs/agents/memory/garrytan-gbrain.md", "docs/agents/capabilities/agent-reach.md", "docs/agents/capabilities/agent-browser.md", "docs/agents/capabilities/apify.md", "docs/agents/capabilities/firecrawl.md", "docs/agents/capabilities/maxun.md", "docs/agents/skills/kajisho5-ffmpeg-skill.md", "docs/media/bananav.md", "docs/media/voicestudio.md", "docs/llm-inference/omniroute.md", "docs/testing/playwright.md", "docs/devops-infra/coolify.md"],
+      "mcp": ["docs/agents/frameworks/crewai-llm-hooks.md", "docs/agents/frameworks/paperclip.md", "docs/agents/memory/garrytan-gbrain.md", "docs/agents/capabilities/agent-reach.md", "docs/agents/capabilities/agent-browser.md", "docs/agents/capabilities/apify.md", "docs/agents/capabilities/firecrawl.md", "docs/agents/capabilities/maxun.md", "docs/agents/skills/kajisho5-ffmpeg-skill.md", "docs/media/bananav.md", "docs/media/filmcraft.md", "docs/media/voicestudio.md", "docs/llm-inference/omniroute.md", "docs/testing/playwright.md", "docs/devops-infra/coolify.md"],
       "memory": ["docs/agents/memory/garrytan-gbrain.md", "docs/agents/memory/topoteretes-cognee.md", "docs/llm-inference/paged-attention.md"],
       "optimization": ["docs/llm-inference/kv-caching.md", "docs/llm-inference/paged-attention.md"],
-      "rust": ["docs/agents/capabilities/agent-browser.md", "docs/media/bananav.md", "docs/media/opencut.md"],
+      "rust": ["docs/agents/capabilities/agent-browser.md", "docs/media/bananav.md", "docs/media/filmcraft.md", "docs/media/opencut.md"],
       "browser": ["docs/agents/capabilities/agent-browser.md", "docs/testing/playwright.md"],
       "verification": ["docs/agents/skills/unlazy.md", "docs/agents/skills/erkamyaman-rea-games.md"],
       "anti-laziness": ["docs/agents/skills/unlazy.md", "docs/agents/skills/dietrichgebert-ponytail.md"],
@@ -484,7 +490,7 @@
       "api-first": ["docs/agents/capabilities/firecrawl.md"],
       "serverless": ["docs/agents/capabilities/apify.md"],
       "marketplace": ["docs/agents/capabilities/apify.md"],
-      "video": ["docs/agents/skills/juneyaooo-rea-video.md", "docs/agents/skills/jakeschincariol-youtube-agent-skill.md", "docs/agents/skills/kajisho5-ffmpeg-skill.md", "docs/agents/skills/soumatheusgomes-editonny.md", "docs/media/lossless-cut.md", "docs/media/opencut.md", "docs/media/bananav.md"],
+      "video": ["docs/agents/skills/juneyaooo-rea-video.md", "docs/agents/skills/jakeschincariol-youtube-agent-skill.md", "docs/agents/skills/kajisho5-ffmpeg-skill.md", "docs/agents/skills/soumatheusgomes-editonny.md", "docs/media/lossless-cut.md", "docs/media/opencut.md", "docs/media/bananav.md", "docs/media/filmcraft.md"],
       "videomd": ["docs/agents/skills/juneyaooo-rea-video.md"],
       "tts": ["docs/media/voicestudio.md", "docs/media/audio8-tts.md"],
       "voice-cloning": ["docs/media/voicestudio.md", "docs/media/audio8-tts.md"],
@@ -503,7 +509,8 @@
     "playwright_with": ["allure-reports", "docker-test-runners"],
     "graphify_with": ["ultracontext"],
     "rea-video_with": ["youtube-agent-skill", "ffmpeg-skill", "rea-games"],
-    "ffmpeg-skill_with": ["lossless-cut", "rea-video", "editonny"],
+    "ffmpeg-skill_with": ["lossless-cut", "rea-video", "editonny", "filmcraft"],
+    "filmcraft_with": ["ffmpeg-skill", "lossless-cut", "bananav"],
     "voicestudio_with": ["audio8-tts", "ffmpeg-skill"],
     "wrappli_with": ["react-vite-capacitor", "appium-android", "apkstart"],
     "apkstart_with": ["wrappli", "react-vite-capacitor", "appium-android"],

@@ -105,6 +105,7 @@ Video editing, lossless cutting, and local voice/TTS tools.
 - `docs/media/lossless-cut.md` - LosslessCut (`mifi/lossless-cut`) cross-platform FFmpeg GUI, CLI, and HTTP API for lossless video and audio cutting and remuxing.
 - `docs/media/opencut.md` - OpenCut (`opencut-app/opencut`) open-source CapCut alternative rewriting onto a shared Rust core with planned plugins and MCP.
 - `docs/media/bananav.md` - BananaV (`acasoq-web/BananaV`) Rust non-linear video editor with GPU effects, OpenFX 1.5 and VST 3 hosts, `bananav-cli`, and MCP server.
+- `docs/media/filmcraft.md` - FilmCraft (`storytold/filmcraft`) pure-Rust NLE (`MIT OR Apache-2.0`) with custom zero-FFmpeg codecs, OTIO/AAF/FCPXML interchange, `filmcraft-cli`, TCP `--control`, and MCP server.
 - `docs/media/voicestudio.md` - VoiceStudio (`debpalash/voicestudio`) local-first ElevenLabs alternative for voice cloning, voice design, dubbing, transcription, REST API, and MCP.
 - `docs/media/audio8-tts.md` - Audio8 TTS (`Edge0-AI/Audio8_TTS`) compact 0.6B and 0.1B zero-shot voice cloning TTS models with PyTorch, ONNX, `llama.cpp`/GGUF, and SGLang Omni runtimes.
 

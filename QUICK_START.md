@@ -64,7 +64,7 @@ Read `README.md` for:
 - **devops-infra/** - CI/CD (GitHub Actions, Telegram, FreeDomain, Coolify)
 - **dev-stacks/** - Full stacks (React+Vite+Capacitor, nanochat)
 - **analysis-docs/** - Codebase analysis (Graphify, Image Blaster)
-- **media/** - Video editing, lossless cutting, and local voice/TTS (LosslessCut, OpenCut, BananaV, VoiceStudio, Audio8 TTS)
+- **media/** - Video editing, lossless cutting, and local voice/TTS (LosslessCut, OpenCut, BananaV, FilmCraft, VoiceStudio, Audio8 TTS)
 - **mobile/** - Android utilities, web-app wrappers, and on-device mobile tools (Wrappli, ApkStart)
 - **resources/** - Catalogs (Free for Dev, Tool Evaluation)
 
